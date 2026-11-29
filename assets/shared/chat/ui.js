@@ -232,6 +232,15 @@ ARC.chat = (() => {
             case 'scroll': closeOnMobile(); document.querySelector(arg)?.scrollIntoView({ behavior: 'smooth' }); break;
             case 'contact': closeOnMobile(); ARC.contact?.prefill({ type: arg }); break;
             case 'link': window.open(arg, '_blank', 'noopener'); break;
+            case 'download': {
+                const a = document.createElement('a');
+                a.href = arg;
+                a.download = arg.split('/').pop();
+                document.body.appendChild(a);
+                a.click();
+                a.remove();
+                break;
+            }
             case 'purchase': ARC.downloads.openPurchase({ reason: 'general' }); break;
             default: break;
         }

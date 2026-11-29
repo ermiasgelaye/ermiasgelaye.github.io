@@ -4,7 +4,7 @@
 (function (root) {
     const ARC = root.ARC || (root.ARC = {});
     ARC.KB = ARC.KB || [];
-    const CV = 'https://mega.nz/file/Ky5yVTgL#H6Bcyr0jAa9LTczV7gFtkA3NnfFNfF4lMIg-e65potI';
+    const CV = '/assets/docs/Ermias-Gaga-Resume.pdf';
 
     ARC.KB.push(
         {
@@ -100,9 +100,9 @@
             id: 'me-cv', topic: 'about', title: 'CV / résumé',
             q: ['download his cv', 'can i see his resume', 'where is the resume'],
             k: ['resume', 'cv', 'download'],
-            a: `You can view or download Ermias's CV (on Google Drive) with the button below or the **Download CV** button at the top of the page.`,
+            a: `You can view or download Ermias's CV (PDF) with the button below or the **Download CV** button at the top of the page.`,
             related: ['me-experience', 'me-contact'],
-            actions: [{ label: 'Download CV', action: `link:${CV}` }]
+            actions: [{ label: 'Download CV', action: `download:${CV}` }]
         },
         {
             id: 'me-stats', topic: 'about', title: 'At a glance',
