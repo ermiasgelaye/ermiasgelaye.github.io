@@ -4,7 +4,7 @@
 (function (root) {
     const ARC = root.ARC || (root.ARC = {});
     ARC.KB = ARC.KB || [];
-    const CV = 'https://drive.google.com/file/d/1XVWFF_t5IVVkVQ-8G8oZ58p-ulXrZjPb/view';
+    const CV = 'https://mega.nz/file/Ky5yVTgL#H6Bcyr0jAa9LTczV7gFtkA3NnfFNfF4lMIg-e65potI';
 
     ARC.KB.push(
         {
